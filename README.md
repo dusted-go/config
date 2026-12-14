@@ -6,9 +6,3 @@
 | `github.com/dusted-go/config/dotenv` | `github.com/dustedcodes/go-pkg/config/dotenv` |
 | `github.com/dusted-go/config/env` | `github.com/dustedcodes/go-pkg/config/env` |
 | `github.com/dusted-go/config/parse` | _no replacement_ |
-
-# Config
-
-Config related Go packages for the use in personal projects.
-
-Quite frankly there's nothing really interesting to see here :)
